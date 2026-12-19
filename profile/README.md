@@ -7,10 +7,11 @@
 [![HK BRN](https://img.shields.io/badge/HK%20BRN-66820292-059669.svg?style=flat-square)](https://www.86hc.com/business-registration-search)
 [![Statutory Coverage](https://img.shields.io/badge/Legal%20Framework-Cap.%20622%20%7C%20Cap.%20310%20%7C%20Cap.%20615-0284c7.svg?style=flat-square)](https://www.86hc.com)
 [![Entity Coverage](https://img.shields.io/badge/Entities-3.9M%2B%20HK%20Corporations-1d6ff2.svg?style=flat-square)](https://www.86hc.com/company-search)
+[![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-86HC%20Extension-1d6ff2.svg?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/86hc-%E2%80%94-hong-kong-company/pamnjmmebloibgekoojbobbaoocockki)
 
 <p align="center">
   <b>恒诚商务有限公司 / HC BUSINESS LIMITED（香港公司注册处持牌 TCSP 编号：TC006431 · 商业登记号码：66820292）</b><br>
-  汇聚全港 <b>390 万+</b> 现存与历史法团档案及 <b>32 家</b>香港法定监管机构持牌名册，提供机构级香港公司查册、商业登记核验、官方存盘卷宗调阅、法团设立登记、周年申报表（Form NAR1）合规及持牌商业银行开户预审服务。
+  汇聚全港 <b>390 万+</b> 现存与历史法团档案及 <b>32 家</b>香港法定监管机构持牌名册，提供机构级香港公司查册、商业登记核验、官方存档卷宗调阅、法团设立登记、周年申报表（Form NAR1）合规及持牌商业银行开户预审服务。
 </p>
 
 [🌐 简体中文官网 (`/`)](https://www.86hc.com) • [🇭🇰 繁體中文專區 (`/tc/`)](https://www.86hc.com/tc/) • [🌍 English Portal (`/en/`)](https://www.86hc.com/en/) • [🔍 香港公司查册](https://www.86hc.com/company-search) • [📑 商业登记证核验](https://www.86hc.com/business-registration-search) • [🏦 香港银行开户](https://www.86hc.com/open-bank-account)
@@ -33,8 +34,8 @@
 | :--- | :--- | :--- | :--- |
 | **香港公司查册中心<br>(Company Search)** | 公司注册处 (CR)<br>《公司条例》(Cap. 622) | 检索 7-8 位公司编号 (CR No.)、中英文法定名称、历次更名记录及法团现存状态（仍注册 Live / 解散 Dissolved） | [公司查册入口](https://www.86hc.com/company-search) |
 | **商业登记查册核验<br>(BRC / BRN Search)** | 税务局商业登记署 (BRO)<br>《商业登记条例》(Cap. 310) | 核验 8 位商业登记号码 (BRN)、唯一业务识别码 (UBI)、分行代号 (`-000`) 及商业登记证现行有效性 | [商业登记查册](https://www.86hc.com/business-registration-search) |
-| **ICRIS 网上查册中心导览<br>(ICRIS Filing Portal)** | 公司注册处综合资讯系统<br>电子查册与条形码索引 | 检索企业历年呈交之法定存盘文件目录（Document Index）、官方条形码（Barcode）及交付状态 | [ICRIS 查册专页](https://www.86hc.com/icris) |
-| **官方存盘卷宗调阅样张<br>(Statutory Filing Dossier)** | 公司注册处法定存盘原件<br>含真实 ICRIS 条形码 | 在线调阅周年申报表 (`NAR1`)、法团成立表格 (`NNC1`)、更改董事及公司秘书通知书 (`ND2A`)、章程细则 (`A&A`) | [官方卷宗样张](https://www.86hc.com/samples) |
+| **ICRIS 网上查册中心导览<br>(ICRIS Filing Portal)** | 公司注册处综合资讯系统<br>电子查册与条形码索引 | 检索企业历年呈交之法定存档文件目录（Document Index）、官方条形码（Barcode）及交付状态 | [ICRIS 查册专页](https://www.86hc.com/icris) |
+| **官方存档卷宗调阅样张<br>(Statutory Filing Dossier)** | 公司注册处法定存档原件<br>含真实 ICRIS 条形码 | 在线调阅周年申报表 (`NAR1`)、法团成立表格 (`NNC1`)、更改董事及公司秘书通知书 (`ND2A`)、章程细则 (`A&A`) | [官方卷宗样张](https://www.86hc.com/samples) |
 | **董事及股东穿透查册<br>(Director & Shareholder)** | 公司注册处董事索引<br>法团成员登记册 | 穿透核查自然人或法人董事在港关联任职法团、持股比例、最终实益拥有人 (UBO) 及控制权链条 | [董事股东查册](https://www.86hc.com/director-shareholder-search) |
 | **香港诉讼与清盘查册<br>(Litigation & Winding-Up)** | 高等法院 / 区域法院<br>破产管理署 (ORO) 第32章 | 排查交易对手民事商业纠纷传票、强制清盘呈请 (Winding-Up Petition)、自动清盘及破产管理记录 | [诉讼清盘查册](https://www.86hc.com/litigation-search) |
 | **香港企业深度尽职调查<br>(Corporate Due Diligence)** | Cap. 615 反洗钱尽调标准<br>多局署交叉核验 | 面向并购融资、大宗跨境贸易与律所合规审查的穿透式 KYC/AML 尽职调查报告定制 | [商业尽职调查](https://www.86hc.com/due-diligence) |
@@ -81,6 +82,12 @@
    香港持牌银行清算编号 (`Clearing Code`) 与 SWIFT BIC、公司注册处法定申报表格（`Cap. 622`）及香港法定监管机构名册结构化 `JSON` 开源数据集。
 5. 🌐 **[`86hc-compliance.github.io`](https://86hc-compliance.github.io)**  
    86HC 香港法团识别码 (`CR No.` / `BRN` / `UBI`) 在线实时校验器与合规基准门户（GitHub Pages 独立站点）。
+6. 🧩 **[`hongkong-company-chrome-extension`](https://github.com/86hc-compliance/hongkong-company-chrome-extension)**  
+   官方 Manifest V3 浏览器扩展（[Chrome Web Store](https://chromewebstore.google.com/detail/86hc-%E2%80%94-hong-kong-company/pamnjmmebloibgekoojbobbaoocockki) + GitHub Releases 离线包）：支持 394 万+ 香港公司与 8 位 BRN/UBI 查册、`W-8BEN-E` Foreign TIN 校验、划词右键三连菜单、弹窗内 ICRIS/BRC 官方 PDF 调阅与免费查名/NAR1 试算。
+7. 🤖 **[`hongkong-company-mcp`](https://github.com/86hc-compliance/hongkong-company-mcp)**  
+   官方 Model Context Protocol (MCP) 服务器与 OpenAPI 3.1.0 规范（12 项法定查册与合规工具、零 Key 试用与 OAuth 2.1 一键授权，含 LangChain / LlamaIndex 集成包）。
+8. ⚡ **[`n8n-nodes-hongkong-company`](https://github.com/86hc-compliance/n8n-nodes-hongkong-company)**  
+   官方 n8n 社区节点与已过审香港公司 KYB / `W-8BEN-E` 自动化工作流模板。
 
 ---
 
@@ -102,16 +109,15 @@
 
 ## 📦 官方开源软件包与开发者门户索引 (Official Package Registries & Developer Portal)
 
-- **Anthropic 官方 MCP 注册中心 (
-egistry.modelcontextprotocol.io)**：
+- **Anthropic 官方 MCP 注册中心 (`registry.modelcontextprotocol.io`)**：
   - [com.86hc/hongkong-company](https://registry.modelcontextprotocol.io/v0.1/servers/com.86hc%2Fhongkong-company/versions/latest)
   - **Streamable HTTP 远程端点**：https://www.86hc.com/wp-json/hkquery/v1/mcp/rpc
-- **NPM 官方软件包库 (
-pmjs.com)**：
-  - [hongkong-company-mcp](https://www.npmjs.com/package/hongkong-company-mcp)（
-px -y hongkong-company-mcp）
+- **NPM 官方软件包库 (`npmjs.com`)**：
+  - [hongkong-company-mcp](https://www.npmjs.com/package/hongkong-company-mcp)（`npx -y hongkong-company-mcp`）
 - **PyPI 官方 Python 软件包库 (pypi.org)**：
   - [hongkong-company-mcp](https://pypi.org/project/hongkong-company-mcp/)（uvx hongkong-company-mcp / pip install hongkong-company-mcp）
+- **Chrome Web Store 官方浏览器扩展 (`chromewebstore.google.com`)**：
+  - [86HC — Hong Kong Company & BRN Lookup](https://chromewebstore.google.com/detail/86hc-%E2%80%94-hong-kong-company/pamnjmmebloibgekoojbobbaoocockki)（开源代码与离线包：[hongkong-company-chrome-extension](https://github.com/86hc-compliance/hongkong-company-chrome-extension)）
 - **GitHub Pages 在线合规核验门户**：[https://86hc-compliance.github.io/](https://86hc-compliance.github.io/)
   - [CR No. / BRN / UBI 在线格式校验器](https://86hc-compliance.github.io/)
   - [周年申报表 (NAR1) 到期日与法定逾期登记附加费计算器](https://86hc-compliance.github.io/nar1-late-fee-calculator.html)
