@@ -8,6 +8,7 @@
 [![Statutory Coverage](https://img.shields.io/badge/Legal%20Framework-Cap.%20622%20%7C%20Cap.%20310%20%7C%20Cap.%20615-0284c7.svg?style=flat-square)](https://www.86hc.com)
 [![Entity Coverage](https://img.shields.io/badge/Entities-3.9M%2B%20HK%20Corporations-1d6ff2.svg?style=flat-square)](https://www.86hc.com/company-search)
 [![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-86HC%20Extension-1d6ff2.svg?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/86hc-%E2%80%94-hong-kong-company/pamnjmmebloibgekoojbobbaoocockki)
+[![Firefox Add-ons](https://img.shields.io/badge/Firefox%20Add--ons-86HC%20Extension-ff7139.svg?style=flat-square&logo=firefoxbrowser&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/86hc-hk-company-brn-lookup/)
 
 <p align="center">
   <b>恒诚商务有限公司 / HC BUSINESS LIMITED（香港公司注册处持牌 TCSP 编号：TC006431 · 商业登记号码：66820292）</b><br>
@@ -83,7 +84,7 @@
 5. 🌐 **[`86hc-compliance.github.io`](https://86hc-compliance.github.io)**  
    86HC 香港法团识别码 (`CR No.` / `BRN` / `UBI`) 在线实时校验器与合规基准门户（GitHub Pages 独立站点）。
 6. 🧩 **[`hongkong-company-chrome-extension`](https://github.com/86hc-compliance/hongkong-company-chrome-extension)**  
-   官方 Manifest V3 浏览器扩展（[Chrome Web Store](https://chromewebstore.google.com/detail/86hc-%E2%80%94-hong-kong-company/pamnjmmebloibgekoojbobbaoocockki) + GitHub Releases 离线包）：支持 394 万+ 香港公司与 8 位 BRN/UBI 查册、`W-8BEN-E` Foreign TIN 校验、划词右键三连菜单、弹窗内 ICRIS/BRC 官方 PDF 调阅与免费查名/NAR1 试算。
+   官方 Manifest V3 浏览器扩展（[Chrome Web Store](https://chromewebstore.google.com/detail/86hc-%E2%80%94-hong-kong-company/pamnjmmebloibgekoojbobbaoocockki) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/86hc-hk-company-brn-lookup/) + GitHub Releases 离线包）：支持 394 万+ 香港公司与 8 位 BRN/UBI 查册、`W-8BEN-E` Foreign TIN 校验、划词右键三连菜单、弹窗内 ICRIS/BRC 官方 PDF 调阅与免费查名/NAR1 试算。
 7. 🤖 **[`hongkong-company-mcp`](https://github.com/86hc-compliance/hongkong-company-mcp)**  
    官方 Model Context Protocol (MCP) 服务器与 OpenAPI 3.1.0 规范（12 项法定查册与合规工具、零 Key 试用与 OAuth 2.1 一键授权，含 LangChain / LlamaIndex 集成包）。
 8. ⚡ **[`n8n-nodes-hongkong-company`](https://github.com/86hc-compliance/n8n-nodes-hongkong-company)**  
@@ -118,6 +119,8 @@
   - [hongkong-company-mcp](https://pypi.org/project/hongkong-company-mcp/)（uvx hongkong-company-mcp / pip install hongkong-company-mcp）
 - **Chrome Web Store 官方浏览器扩展 (`chromewebstore.google.com`)**：
   - [86HC — Hong Kong Company & BRN Lookup](https://chromewebstore.google.com/detail/86hc-%E2%80%94-hong-kong-company/pamnjmmebloibgekoojbobbaoocockki)（开源代码与离线包：[hongkong-company-chrome-extension](https://github.com/86hc-compliance/hongkong-company-chrome-extension)）
+- **Firefox 官方扩展商店插件 (`addons.mozilla.org`)**：
+  - [86HC — Hong Kong Company & BRN Lookup](https://addons.mozilla.org/en-US/firefox/addon/86hc-hk-company-brn-lookup/)（`v1.1.0` · Manifest V3 · 开源代码：[hongkong-company-chrome-extension](https://github.com/86hc-compliance/hongkong-company-chrome-extension)）
 - **GitHub Pages 在线合规核验门户**：[https://86hc-compliance.github.io/](https://86hc-compliance.github.io/)
   - [CR No. / BRN / UBI 在线格式校验器](https://86hc-compliance.github.io/)
   - [周年申报表 (NAR1) 到期日与法定逾期登记附加费计算器](https://86hc-compliance.github.io/nar1-late-fee-calculator.html)
