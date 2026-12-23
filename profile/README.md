@@ -6,13 +6,13 @@
 [![TCSP Licence](https://img.shields.io/badge/TCSP%20Licence-TC006431-1d6ff2.svg?style=flat-square)](https://www.tcsp.cr.gov.hk/tcspls/search/public-search?k=TC006431)
 [![HK BRN](https://img.shields.io/badge/HK%20BRN-66820292-059669.svg?style=flat-square)](https://www.86hc.com/business-registration-search)
 [![Statutory Coverage](https://img.shields.io/badge/Legal%20Framework-Cap.%20622%20%7C%20Cap.%20310%20%7C%20Cap.%20615-0284c7.svg?style=flat-square)](https://www.86hc.com)
-[![Entity Coverage](https://img.shields.io/badge/Entities-3.9M%2B%20HK%20Corporations-1d6ff2.svg?style=flat-square)](https://www.86hc.com/company-search)
+[![Entity Coverage](https://img.shields.io/badge/Entities-3.94M%2B%20HK%20Corporations-1d6ff2.svg?style=flat-square)](https://www.86hc.com/company-search)
 [![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-86HC%20Extension-1d6ff2.svg?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/86hc-%E2%80%94-hong-kong-company/pamnjmmebloibgekoojbobbaoocockki)
 [![Firefox Add-ons](https://img.shields.io/badge/Firefox%20Add--ons-86HC%20Extension-ff7139.svg?style=flat-square&logo=firefoxbrowser&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/86hc-hk-company-brn-lookup/)
 
 <p align="center">
-  <b>恒诚商务有限公司 / HC BUSINESS LIMITED（香港公司注册处持牌 TCSP 编号：TC006431 · 商业登记号码：66820292）</b><br>
-  汇聚全港 <b>390 万+</b> 现存与历史法团档案及 <b>32 家</b>香港法定监管机构持牌名册，提供机构级香港公司查册、商业登记核验、官方存档卷宗调阅、法团设立登记、周年申报表（Form NAR1）合规及持牌商业银行开户预审服务。
+  <b>恒诚（86HC · 86hc.com）</b> — 由香港法团 <b>恒诚商务有限公司（HC BUSINESS LIMITED）</b> 运营（CR No.：2442486 · 商业登记号码：66820292 · TCSP 牌照编号：TC006431）<br>
+  汇聚全港 <b>394 万+</b> 现存与历史法团档案及 <b>38 家</b>香港法定监管机构持牌名册，提供机构级香港公司查册、商业登记核验、官方存档卷宗调阅、法团设立登记、周年申报表（Form NAR1）合规及商业银行开户预审服务。
 </p>
 
 [🌐 简体中文官网 (`/`)](https://www.86hc.com) • [🇭🇰 繁體中文專區 (`/tc/`)](https://www.86hc.com/tc/) • [🌍 English Portal (`/en/`)](https://www.86hc.com/en/) • [🔍 香港公司查册](https://www.86hc.com/company-search) • [📑 商业登记证核验](https://www.86hc.com/business-registration-search) • [🏦 香港银行开户](https://www.86hc.com/open-bank-account)
@@ -23,7 +23,7 @@
 
 ### 🏛️ 机构资质与法理定位 / Institutional Identity & Statutory Credentials
 
-**恒诚 / HC (`86hc.com`)** 隶属于香港依法注册成立的 **恒诚商务有限公司 (HC BUSINESS LIMITED)**，严格遵循香港法例第 622 章《公司条例》、第 310 章《商业登记条例》及第 615 章《打击洗钱及恐怖分子资金筹集条例》，持有香港公司注册处核发的 **信托或公司服务提供者牌照（TCSP Licence No.: `TC006431`）**。
+**恒诚 / 86HC（`86hc.com`）** 由香港依法注册成立的 **恒诚商务有限公司（HC BUSINESS LIMITED，公司编号 CR No.：`2442486` · 商业登记号码 BRN/UBI：`66820292`）** 运营，严格遵循香港法例第 622 章《公司条例》、第 310 章《商业登记条例》及第 615 章《打击洗钱及恐怖分子资金筹集条例》，持有香港公司注册处核发的 **信托或公司服务提供者牌照（TCSP Licence No.: `TC006431`）**，并为 **香港总商会（HKGCC）正式会员（Membership No.: `HKH0982`）**。
 
 我们为跨国金融机构、跨境律所、会计师事务所、VC/PE 投研团队及出海企业提供可溯源的香港官方登记册（Statutory Registers）数据核验与法团全生命周期合规服务。
 
@@ -33,10 +33,10 @@
 
 | 专业查册与尽调模块 | 法定依据与数据覆盖范围 | 典型合规应用场景 | 官方直达路由 |
 | :--- | :--- | :--- | :--- |
-| **香港公司查册中心<br>(Company Search)** | 公司注册处 (CR)<br>《公司条例》(Cap. 622) | 检索 7-8 位公司编号 (CR No.)、中英文法定名称、历次更名记录及法团现存状态（仍注册 Live / 解散 Dissolved） | [公司查册入口](https://www.86hc.com/company-search) |
+| **香港公司查册中心<br>(Company Search)** | 公司注册处 (CR)<br>《公司条例》(Cap. 622) | 检索 7 位公司编号 (CR No.) 与 8 位商业登记号码 (BRN/UBI)、中英文法定名称、历次更名记录及法团现存状态（仍注册 Live / 解散 Dissolved） | [公司查册入口](https://www.86hc.com/company-search) |
 | **商业登记查册核验<br>(BRC / BRN Search)** | 税务局商业登记署 (BRO)<br>《商业登记条例》(Cap. 310) | 核验 8 位商业登记号码 (BRN)、唯一业务识别码 (UBI)、分行代号 (`-000`) 及商业登记证现行有效性 | [商业登记查册](https://www.86hc.com/business-registration-search) |
 | **ICRIS 网上查册中心导览<br>(ICRIS Filing Portal)** | 公司注册处综合资讯系统<br>电子查册与条形码索引 | 检索企业历年呈交之法定存档文件目录（Document Index）、官方条形码（Barcode）及交付状态 | [ICRIS 查册专页](https://www.86hc.com/icris) |
-| **官方存档卷宗调阅样张<br>(Statutory Filing Dossier)** | 公司注册处法定存档原件<br>含真实 ICRIS 条形码 | 在线调阅周年申报表 (`NAR1`)、法团成立表格 (`NNC1`)、更改董事及公司秘书通知书 (`ND2A`)、章程细则 (`A&A`) | [官方卷宗样张](https://www.86hc.com/samples) |
+| **官方存档卷宗调阅样张<br>(Statutory Filing Dossier)** | 公司注册处法定存档原件<br>含真实 ICRIS 条形码 | 在线调阅周年申报表 (`NAR1`)、法团成立表格 (`NNC1`)、更改董事及公司秘书通知书 (`ND2A`)、组织章程细则（Articles of Association） | [官方卷宗样张](https://www.86hc.com/samples) |
 | **董事及股东穿透查册<br>(Director & Shareholder)** | 公司注册处董事索引<br>法团成员登记册 | 穿透核查自然人或法人董事在港关联任职法团、持股比例、最终实益拥有人 (UBO) 及控制权链条 | [董事股东查册](https://www.86hc.com/director-shareholder-search) |
 | **香港诉讼与清盘查册<br>(Litigation & Winding-Up)** | 高等法院 / 区域法院<br>破产管理署 (ORO) 第32章 | 排查交易对手民事商业纠纷传票、强制清盘呈请 (Winding-Up Petition)、自动清盘及破产管理记录 | [诉讼清盘查册](https://www.86hc.com/litigation-search) |
 | **香港企业深度尽职调查<br>(Corporate Due Diligence)** | Cap. 615 反洗钱尽调标准<br>多局署交叉核验 | 面向并购融资、大宗跨境贸易与律所合规审查的穿透式 KYC/AML 尽职调查报告定制 | [商业尽职调查](https://www.86hc.com/due-diligence) |
@@ -49,7 +49,7 @@
 
 | 法团与银行合规业务 | 主管机构与法例标准 | 核心服务交付物 | 官方直达路由 |
 | :--- | :--- | :--- | :--- |
-| **香港法团设立登记<br>(Company Incorporation)** | 公司注册处 (CR) & BRO<br>Cap. 622 第67条 | 法定名称查重、法团成立表格 (`Form NNC1/NNC1G`)、章程细则 (`A&A`)、公司注册证书 (`CI`) 与商业登记证 (`BRC`) 申领 | [公司设立登记](https://www.86hc.com/company-incorporation) |
+| **香港法团设立登记<br>(Company Incorporation)** | 公司注册处 (CR) & BRO<br>Cap. 622 第67条 | 法定名称查重、法团成立表格 (`Form NNC1/NNC1G`)、组织章程细则（Articles of Association）、公司注册证书 (`CI`) 与商业登记证 (`BRC`) 申领 | [公司设立登记](https://www.86hc.com/company-incorporation) |
 | **法定秘书与周年申报<br>(Annual Return & BRC)** | 公司注册处 & 商业登记署<br>Cap. 622 第662条 | 委任持牌法定公司秘书、呈交周年申报表 (`Form NAR1`)、商业登记证续期换领、备存重要控制人登记册 (`SCR`) | [周年申报合规](https://www.86hc.com/company-annual-return) |
 | **法团信息与架构变更<br>(Company Alteration)** | 公司注册处 (CR)<br>法定变更通知书体系 | 董事及公司秘书委任/辞任 (`ND2A/ND2B`)、股份配发申报 (`NSC1`)、注册办事处地址更改 (`NR1`)、公司更名 (`NNC2`) | [法团变更服务](https://www.86hc.com/company-alteration) |
 | **香港商业银行开户总览<br>(Corporate Bank Account)** | 香港金管局 (HKMA) 监管<br>合作银行授权转介渠道 | 离岸与在岸贸易法团开户合规材料预审、商业背景梳理、查册卷宗配套及多银行预约递交 | [香港银行开户](https://www.86hc.com/open-bank-account) |
@@ -60,7 +60,7 @@
 
 ### 📊 三、香港法定监管牌照名册与商业大数据目录 / Regulatory & Industry Directories
 
-- 🏛️ **[香港 32 家法定监管机构持牌名册总览 (`/regulator`)](https://www.86hc.com/regulator)**（[繁體中文監管專區 `/tc/regulator`](https://www.86hc.com/tc/regulator)）：
+- 🏛️ **[香港 38 家法定监管机构持牌名册总览 (`/regulator`)](https://www.86hc.com/regulator)**（[繁體中文監管專區 `/tc/regulator`](https://www.86hc.com/tc/regulator)）：
   - [香港证监会 (SFC) 持牌法团及负责人员名册](https://www.86hc.com/tc/regulator/sfc)
   - [香港金融管理局 (HKMA) 认可机构与持牌银行名册](https://www.86hc.com/tc/regulator/hkma)
   - [香港公司注册处 (TCSP) 信托或公司服务提供者持牌人名册](https://www.86hc.com/tc/regulator/tcsp)
@@ -76,7 +76,7 @@
 1. 📦 **[`hk-company-registry-validator`](https://github.com/86hc-compliance/hk-company-registry-validator)**  
    香港公司编号 (CR No.)、8 位商业登记号码 (BRN)、唯一业务识别码 (UBI) 及未申领商业登记证临时替代号 (`C+CR`) 多语言校验库（支持 **Python / JavaScript / TypeScript / PHP**）。
 2. 📚 **[`awesome-hong-kong-corporate-compliance`](https://github.com/86hc-compliance/awesome-hong-kong-corporate-compliance)**  
-   香港法团设立登记、存续合规三轨制（NAR1 周年申报 / BRC 续期 / 利得税核数）、法定逾期附加费阶梯表及 32 家监管牌照核验指南。
+   香港法团设立登记、存续合规三轨制（NAR1 周年申报 / BRC 续期 / 利得税核数）、法定逾期附加费阶梯表及 38 家监管牌照核验指南。
 3. 🏦 **[`hk-bank-onboarding-kyc-guide`](https://github.com/86hc-compliance/hk-bank-onboarding-kyc-guide)**  
    香港持牌商业银行（HSBC 汇丰 / BOCHK 中银 / OCBC 华侨 / DBS 星展）企业开户 KYC 尽调卷宗清单、注册办事处地址合规排查与银行审计询证函（`ASD010`）标准指引。
 4. 🗂️ **[`hk-statutory-compliance-datasets`](https://github.com/86hc-compliance/hk-statutory-compliance-datasets)**  
@@ -89,12 +89,19 @@
    官方 Model Context Protocol (MCP) 服务器与 OpenAPI 3.1.0 规范（12 项法定查册与合规工具、零 Key 试用与 OAuth 2.1 一键授权，含 LangChain / LlamaIndex 集成包）。
 8. ⚡ **[`n8n-nodes-hongkong-company`](https://github.com/86hc-compliance/n8n-nodes-hongkong-company)**  
    官方 n8n 社区节点与已过审香港公司 KYB / `W-8BEN-E` 自动化工作流模板。
+9. 🔧 **[`hk-company-kyb-action`](https://github.com/86hc-compliance/hk-company-kyb-action)**  
+   GitHub Marketplace Action（`86hc-compliance/hk-company-kyb-action@v1`），支持 CI/CD 批量香港公司 KYB、8 位 BRN/UBI 与 `Form NAR1` 合规核验。
+10. 💻 **[`hongkong-company-vscode`](https://github.com/86hc-compliance/hongkong-company-vscode)**  
+    VS Code Marketplace 与 Open VSX 官方扩展（`86HC.hk-company-kyb-mcp`），一键配置 86HC 远程 MCP 并直查香港公司与 8 位 BRN。
+11. 🤖 **[`dify-plugin-hongkong-company`](https://github.com/86hc-compliance/dify-plugin-hongkong-company)**  
+    Dify 官方市场插件（`86hc-compliance/hongkong_company`），支持 Agent / Workflow 原生调用香港公司查册、ICRIS 存档目录与银行开户预审。
 
 ---
 
 ### 📬 官方机构联络与牌照核验 / Official Contact & Verification
 
-- **运营主体**：恒诚商务有限公司 / HC BUSINESS LIMITED
+- **平台品牌**：恒诚 / 86HC（[https://www.86hc.com](https://www.86hc.com)）
+- **法定运营母体**：恒诚商务有限公司 / HC BUSINESS LIMITED（公司编号 CR No. `2442486`）
 - **法定识别码**：香港商业登记号码 (BRN) `66820292` ｜ 唯一业务识别码 (UBI) `66820292-000`
 - **TCSP 牌照编号**：`TC006431`（[点击前往香港公司注册处 TCSP 官方名册核验](https://www.tcsp.cr.gov.hk/tcspls/search/public-search?k=TC006431)）
 - **香港注册办事处地址**：香港尖沙咀漆咸道南 45-51 号其士大厦 8 楼 801 室 (`ROOM 801, CHEVALIER HOUSE, 45-51 CHATHAM ROAD SOUTH, TSIM SHA TSUI, HONG KONG`)
@@ -103,7 +110,7 @@
 - **官方网站**：[https://www.86hc.com](https://www.86hc.com)
 
 <div align="center">
-  <sub>© HC BUSINESS LIMITED (86hc.com). All rights reserved. Authorized Corporate Services Provider (TCSP Licence: TC006431).</sub>
+  <sub>© 86HC (86hc.com) · Operated by HC BUSINESS LIMITED (CR No. 2442486 · BRN 66820292 · TCSP Licence: TC006431). All rights reserved.</sub>
 </div>
 
 ---
@@ -128,7 +135,7 @@
   - [香港商业银行公司开户 KYC 材料与官方资费对比矩阵](https://86hc-compliance.github.io/hk-bank-account-opening-comparison.html)
   - [《公司条例》（第622章）法定表格与 NAR1 规费阶梯表](https://86hc-compliance.github.io/hk-companies-registry-forms-nar1-nnc1.html)
   - [香港司法机构案件编号前缀解析 (HCA / HCCW) 与清盘尽调指南](https://86hc-compliance.github.io/hk-litigation-winding-up-due-diligence.html)
-  - [香港 32 家法定监管机构与金融牌照查册总目录](https://86hc-compliance.github.io/hk-32-regulatory-licences-directory.html)
+  - [香港 38 家法定监管机构与金融牌照查册总目录](https://86hc-compliance.github.io/hk-32-regulatory-licences-directory.html)
   - [繁體中文合規門戶 (/tc/)](https://86hc-compliance.github.io/tc/) · [English Compliance Hub (/en/)](https://86hc-compliance.github.io/en/) · [AI 知识索引 (llms.txt)](https://86hc-compliance.github.io/llms.txt)
 - **Google 官方 Go 语言模块中心 (`pkg.go.dev`)**：
   - [`github.com/86hc-compliance/hk-company-registry-validator`](https://pkg.go.dev/github.com/86hc-compliance/hk-company-registry-validator)
