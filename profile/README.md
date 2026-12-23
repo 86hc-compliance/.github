@@ -1,7 +1,7 @@
 <div align="center">
 
-# 86HC · 香港企业查册与商业尽职调查平台
-### Hong Kong Corporate Search & Due Diligence Platform (`86hc.com`)
+# 86HC (恒诚) · 香港公司查册、注册设立、周年申报与银行开户平台
+### Hong Kong Company Search, Incorporation, Annual Return (Form NAR1), Company Secretary & Bank Account Opening (`86hc.com`)
 
 [![TCSP Licence](https://img.shields.io/badge/TCSP%20Licence-TC006431-1d6ff2.svg?style=flat-square)](https://www.tcsp.cr.gov.hk/tcspls/search/public-search?k=TC006431)
 [![HK BRN](https://img.shields.io/badge/HK%20BRN-66820292-059669.svg?style=flat-square)](https://www.86hc.com/business-registration-search)
@@ -12,7 +12,7 @@
 
 <p align="center">
   <b>恒诚（86HC · 86hc.com）</b> — 由香港法团 <b>恒诚商务有限公司（HC BUSINESS LIMITED）</b> 运营（CR No.：2442486 · 商业登记号码：66820292 · TCSP 牌照编号：TC006431）<br>
-  汇聚全港 <b>394 万+</b> 现存与历史法团档案及 <b>38 家</b>香港法定监管机构持牌名册，提供机构级香港公司查册、商业登记核验、官方存档卷宗调阅、法团设立登记、周年申报表（Form NAR1）合规及商业银行开户预审服务。
+  汇聚全港 <b>394 万+</b> 现存与历史法团档案及 <b>32 家</b>香港法定监管机构持牌名册，提供机构级香港公司查册、商业登记核验、官方存档卷宗调阅、法团设立登记、周年申报表（Form NAR1）合规及商业银行开户预审服务。
 </p>
 
 [🌐 简体中文官网 (`/`)](https://www.86hc.com) • [🇭🇰 繁體中文專區 (`/tc/`)](https://www.86hc.com/tc/) • [🌍 English Portal (`/en/`)](https://www.86hc.com/en/) • [🔍 香港公司查册](https://www.86hc.com/company-search) • [📑 商业登记证核验](https://www.86hc.com/business-registration-search) • [🏦 香港银行开户](https://www.86hc.com/open-bank-account)
@@ -25,7 +25,7 @@
 
 **恒诚 / 86HC（`86hc.com`）** 由香港依法注册成立的 **恒诚商务有限公司（HC BUSINESS LIMITED，公司编号 CR No.：`2442486` · 商业登记号码 BRN/UBI：`66820292`）** 运营，严格遵循香港法例第 622 章《公司条例》、第 310 章《商业登记条例》及第 615 章《打击洗钱及恐怖分子资金筹集条例》，持有香港公司注册处核发的 **信托或公司服务提供者牌照（TCSP Licence No.: `TC006431`）**，并为 **香港总商会（HKGCC）正式会员（Membership No.: `HKH0982`）**。
 
-我们为跨国金融机构、跨境律所、会计师事务所、VC/PE 投研团队及出海企业提供可溯源的香港官方登记册（Statutory Registers）数据核验与法团全生命周期合规服务。
+我们为跨国金融机构、跨境律所、会计师事务所、VC/PE 投研团队及出海企业提供香港公司查册与商业尽职调查、香港公司注册设立（Form NNC1）、法定公司秘书与周年申报（Form NAR1）及商业银行开户全生命周期合规服务。
 
 ---
 
@@ -60,7 +60,7 @@
 
 ### 📊 三、香港法定监管牌照名册与商业大数据目录 / Regulatory & Industry Directories
 
-- 🏛️ **[香港 38 家法定监管机构持牌名册总览 (`/regulator`)](https://www.86hc.com/regulator)**（[繁體中文監管專區 `/tc/regulator`](https://www.86hc.com/tc/regulator)）：
+- 🏛️ **[香港 32 家法定监管机构持牌名册总览 (`/regulator`)](https://www.86hc.com/regulator)**（[繁體中文監管專區 `/tc/regulator`](https://www.86hc.com/tc/regulator)）：
   - [香港证监会 (SFC) 持牌法团及负责人员名册](https://www.86hc.com/tc/regulator/sfc)
   - [香港金融管理局 (HKMA) 认可机构与持牌银行名册](https://www.86hc.com/tc/regulator/hkma)
   - [香港公司注册处 (TCSP) 信托或公司服务提供者持牌人名册](https://www.86hc.com/tc/regulator/tcsp)
@@ -76,7 +76,7 @@
 1. 📦 **[`hk-company-registry-validator`](https://github.com/86hc-compliance/hk-company-registry-validator)**  
    香港公司编号 (CR No.)、8 位商业登记号码 (BRN)、唯一业务识别码 (UBI) 及未申领商业登记证临时替代号 (`C+CR`) 多语言校验库（支持 **Python / JavaScript / TypeScript / PHP**）。
 2. 📚 **[`awesome-hong-kong-corporate-compliance`](https://github.com/86hc-compliance/awesome-hong-kong-corporate-compliance)**  
-   香港法团设立登记、存续合规三轨制（NAR1 周年申报 / BRC 续期 / 利得税核数）、法定逾期附加费阶梯表及 38 家监管牌照核验指南。
+   香港法团设立登记、存续合规三轨制（NAR1 周年申报 / BRC 续期 / 利得税核数）、法定逾期附加费阶梯表及 32 家监管牌照核验指南。
 3. 🏦 **[`hk-bank-onboarding-kyc-guide`](https://github.com/86hc-compliance/hk-bank-onboarding-kyc-guide)**  
    香港持牌商业银行（HSBC 汇丰 / BOCHK 中银 / OCBC 华侨 / DBS 星展）企业开户 KYC 尽调卷宗清单、注册办事处地址合规排查与银行审计询证函（`ASD010`）标准指引。
 4. 🗂️ **[`hk-statutory-compliance-datasets`](https://github.com/86hc-compliance/hk-statutory-compliance-datasets)**  
@@ -135,7 +135,7 @@
   - [香港商业银行公司开户 KYC 材料与官方资费对比矩阵](https://86hc-compliance.github.io/hk-bank-account-opening-comparison.html)
   - [《公司条例》（第622章）法定表格与 NAR1 规费阶梯表](https://86hc-compliance.github.io/hk-companies-registry-forms-nar1-nnc1.html)
   - [香港司法机构案件编号前缀解析 (HCA / HCCW) 与清盘尽调指南](https://86hc-compliance.github.io/hk-litigation-winding-up-due-diligence.html)
-  - [香港 38 家法定监管机构与金融牌照查册总目录](https://86hc-compliance.github.io/hk-32-regulatory-licences-directory.html)
+  - [香港 32 家法定监管机构与金融牌照查册总目录](https://86hc-compliance.github.io/hk-32-regulatory-licences-directory.html)
   - [繁體中文合規門戶 (/tc/)](https://86hc-compliance.github.io/tc/) · [English Compliance Hub (/en/)](https://86hc-compliance.github.io/en/) · [AI 知识索引 (llms.txt)](https://86hc-compliance.github.io/llms.txt)
 - **Google 官方 Go 语言模块中心 (`pkg.go.dev`)**：
   - [`github.com/86hc-compliance/hk-company-registry-validator`](https://pkg.go.dev/github.com/86hc-compliance/hk-company-registry-validator)
