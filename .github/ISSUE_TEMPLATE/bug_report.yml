@@ -1,0 +1,42 @@
+name: Bug Report
+description: Report a bug or unexpected behaviour in an 86HC open-source package or integration
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting an issue. For **security vulnerabilities**, please do not open a public issue — email `compliance@86hc.com` or use https://www.86hc.com/en/data-correction.
+  - type: input
+    id: component
+    attributes:
+      label: Package / Component & Version
+      description: Specify the package, extension, or dataset version (e.g., `hongkong-company-mcp v1.4.0`, `Node 22`).
+      placeholder: hongkong-company-mcp v1.4.0
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: Minimal steps, command, or input needed to reproduce the issue.
+      placeholder: |
+        1. Run ...
+        2. Call tool ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs Actual Behaviour
+      description: Describe what you expected to happen and what actually happened.
+    validations:
+      required: true
+  - type: checkboxes
+    id: hygiene
+    attributes:
+      label: Privacy & Security Check
+      options:
+        - label: I have removed all API keys (`hkq_live_...`), OAuth tokens, passwords, and personal/client KYC data from this report.
+          required: true
