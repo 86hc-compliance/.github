@@ -1,0 +1,24 @@
+name: Feature Request
+description: Suggest an improvement, new integration, or Hong Kong statutory dataset addition
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Use Case / Problem Statement
+      description: What workflow or compliance verification task are you trying to solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe the behaviour, schema, API field, or documentation update you would like to see.
+    validations:
+      required: true
+  - type: textarea
+    id: reference
+    attributes:
+      label: Statutory / Official Reference (Optional)
+      description: Link to any Hong Kong Companies Ordinance (Cap. 622), Business Registration Ordinance (Cap. 310), regulatory register, or official specification supporting this request.
